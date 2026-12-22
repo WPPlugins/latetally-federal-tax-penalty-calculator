@@ -1,0 +1,26 @@
+/* LateTally Federal Tax Penalty Calculator: minimal styles that inherit the theme's fonts and colors. */
+.latetally { margin: 1.5em 0; padding: 1em 1.25em; border: 1px solid currentColor; border-radius: 6px; }
+.latetally-form { margin: 0; }
+.latetally-fields { display: flex; flex-wrap: wrap; gap: 0 1.5em; }
+.latetally-field { margin: 0 0 0.75em; }
+.latetally-field label { display: block; font-weight: 600; margin-bottom: 0.25em; }
+.latetally-field input { width: 13rem; max-width: 100%; box-sizing: border-box; font: inherit; padding: 0.4em; }
+.latetally-field select { width: auto; min-width: 13rem; max-width: 100%; box-sizing: border-box; font: inherit; padding: 0.4em; }
+.latetally-check { margin: 0 0 0.75em; }
+.latetally-pays { margin: 0 0 0.75em; }
+.latetally-pays summary, .latetally-months-box summary { cursor: pointer; font-weight: 600; }
+.latetally-scroll { overflow-x: auto; }
+.latetally-table { border-collapse: collapse; font-size: 0.92em; margin: 0.5em 0 0; }
+.latetally-table th { text-align: left; font-weight: 600; font-size: 0.9em; padding: 0.25em 0.5em 0.25em 0; vertical-align: bottom; }
+.latetally-table td { padding: 0.2em 0.5em 0.2em 0; vertical-align: middle; }
+.latetally-table input { box-sizing: border-box; font: inherit; padding: 0.3em; width: 11em; max-width: 100%; }
+.latetally-table .latetally-num { text-align: right; white-space: nowrap; font-variant-numeric: tabular-nums; }
+.latetally-months { min-width: 30rem; }
+.latetally-result { margin-top: 1em; padding-top: 0.75em; border-top: 1px solid currentColor; }
+.latetally-stats { display: grid; grid-template-columns: repeat(auto-fill, minmax(10rem, 1fr)); gap: 0.5em 1em; margin: 0 0 0.75em; }
+.latetally-stats dt { font-size: 0.85em; margin: 0; }
+.latetally-stats dd { font-weight: 700; margin: 0; font-variant-numeric: tabular-nums; }
+.latetally-stats .latetally-win dd { font-size: 1.25em; }
+.latetally-small { font-size: 0.85em; }
+.latetally-button { margin: 1em 0 0; }
+.latetally [hidden] { display: none; }

@@ -1,0 +1,18 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "latetally-federal-tax-penalty-calculator/calculator",
+	"version": "0.1.0",
+	"title": "LateTally Penalty and Interest Calculator",
+	"category": "widgets",
+	"icon": "calculator",
+	"description": "IRS late-filing and late-payment penalties and interest on a Form 1040 balance due.",
+	"keywords": [ "irs", "tax penalty", "interest", "late filing", "calculator" ],
+	"textdomain": "latetally-federal-tax-penalty-calculator",
+	"attributes": {
+		"year": { "type": "string", "default": "" }
+	},
+	"supports": { "html": false, "align": [ "wide" ], "spacing": { "margin": true, "padding": true } },
+	"editorScript": "file:./index.js",
+	"render": "file:./render.php"
+}
